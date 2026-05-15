@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Simple Calculator</h1>
+    <div class="row">
+      <input id="a" type="number" value="0" />
+      <input id="b" type="number" value="0" />
+    </div>
+    <div class="row">
+      <button data-op="add">+</button>
+      <button data-op="subtract">-</button>
+      <button data-op="multiply">×</button>
+      <button data-op="divide">÷</button>
+    </div>
+    <p>Result: <span id="result">0</span></p>
+  </main>
+  <script src="calculator.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

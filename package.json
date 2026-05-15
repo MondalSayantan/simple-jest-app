@@ -1,0 +1,11 @@
+{
+  "name": "simple-jest-app",
+  "version": "1.0.0",
+  "description": "Simple HTML/CSS/JS calculator with Jest tests",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
